@@ -1,0 +1,19 @@
+/* 
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+@import url('https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: global styles */
+body {
+  @apply bg-gray-50 text-gray-900 dark:bg-zinc-900 dark:text-zinc-100;
+  font-family: "Josefin Sans", sans-serif;
+  
+}
